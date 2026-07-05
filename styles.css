@@ -1,0 +1,141 @@
+/* ---------- tokens ---------- */
+
+:root {
+  --color-bg: #faf9f6;
+  --color-text: #1c1b19;
+  --color-muted: #6f6a63;
+  --color-rule: #ddd8d0;
+  --color-accent: #8a3b24;
+
+  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --measure: 42rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+}
+
+/* ---------- reset ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-serif);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- layout ---------- */
+
+.site-header,
+main,
+.site-footer {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.site-header {
+  padding-top: clamp(3rem, 10vw, 6rem);
+  padding-bottom: clamp(2rem, 6vw, 3rem);
+}
+
+.chair {
+  padding-block: clamp(3rem, 8vw, 5rem);
+  border-top: 1px solid var(--color-rule);
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-rule);
+  padding-block: clamp(2rem, 5vw, 3rem);
+}
+
+/* ---------- typography ---------- */
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin: 0 0 0.75rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.2rem + 4vw, 3.5rem);
+  line-height: 1.1;
+  margin: 0 0 1.25rem;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.1rem + 2vw, 2.25rem);
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+  text-wrap: balance;
+}
+
+.intro,
+.note {
+  font-size: clamp(1rem, 0.94rem + 0.3vw, 1.125rem);
+  max-width: 38ch;
+  text-wrap: pretty;
+}
+
+.intro {
+  color: var(--color-text);
+  margin: 0;
+}
+
+.note {
+  margin: 1.5rem 0 0;
+}
+
+.meta {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 1.5rem;
+}
+
+.dot {
+  margin-inline: 0.35em;
+}
+
+.site-footer p {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+  margin: 0;
+}
+
+/* ---------- image placeholder ---------- */
+
+.image-placeholder {
+  aspect-ratio: 4 / 3;
+  border: 1px dashed var(--color-rule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.image-placeholder span {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+}
